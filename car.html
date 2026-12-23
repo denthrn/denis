@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомобиль — AutoHistory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <b>AutoHistory</b>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="brands.html">Бренды</a>
+        <a href="history.html">История</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="box">
+        <img id="car-image" class="history-img" src="" alt="Автомобиль">
+        <h2 id="car-title">Загрузка...</h2>
+        <p id="car-info"></p>
+
+        <h3>История автомобиля</h3>
+        <p id="car-description"></p>
+
+        <h3>Технические характеристики</h3>
+        <p id="car-specs"></p>
+
+        <a href="brands.html" class="btn">← Назад к брендам</a>
+    </div>
+</div>
+
+<script>
+const cars = {
+    bmw: {
+        title: "BMW M3 (1986)",
+        image: "bmw.jpg",
+        info: "Страна: Германия | Мощность: 200 л.с.",
+        description: "BMW M3 первого поколения появилась в 1986 году. Автомобиль был создан на базе BMW 3 Series E30. Модель получила спортивный характер и стала известна благодаря участию в автомобильных соревнованиях.",
+        specs: "Двигатель: 2.3 литра. Тип кузова: купе. Привод: задний."
+    },
+    toyota: {
+        title: "Toyota Supra (1993)",
+        image: "toyota.jpg",
+        info: "Страна: Япония | Мощность: 330 л.с.",
+        description: "Toyota Supra четвёртого поколения появилась в 1993 году. Автомобиль получил мощный двигатель 2JZ-GTE с турбонаддувом и стал популярным среди любителей спортивных машин.",
+        specs: "Двигатель: 3.0 литра. Тип кузова: купе. Привод: задний."
+    },
+    mercedes: {
+        title: "Mercedes-Benz 300SL (1954)",
+        image: "mercedes.jpg",
+        info: "Страна: Германия | Мощность: 215 л.с.",
+        description: "Mercedes-Benz 300SL был представлен в 1954 году. Автомобиль прославился дверями типа «крыло чайки», красивым дизайном и передовыми технологиями своего времени.",
+        specs: "Двигатель: 3.0 литра. Тип кузова: купе. Привод: задний."
+    }
+};
+
+const params = new URLSearchParams(window.location.search);
+const id = params.get("car");
+const car = cars[id];
+
+if (car) {
+    document.title = car.title + " — AutoHistory";
+    document.getElementById("car-title").textContent = car.title;
+    document.getElementById("car-image").src = car.image;
+    document.getElementById("car-image").alt = car.title;
+    document.getElementById("car-info").textContent = car.info;
+    document.getElementById("car-description").textContent = car.description;
+    document.getElementById("car-specs").textContent = car.specs;
+} else {
+    document.getElementById("car-title").textContent = "Автомобиль не найден";
+    document.getElementById("car-image").style.display = "none";
+}
+</script>
+</body>
+</html>

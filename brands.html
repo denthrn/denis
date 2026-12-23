@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru"
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бренды - AutoHistory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <heder>
+        <b>AutoHistory</b>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="brands.html">Бренды</a>
+            <a href="history.html">История</a>
+            <span class="tree">🎄</span>
+        </nav>
+    </heder>
+
+    <dif class="container">
+        <h2>Популярные бренды</h2>
+
+        <button class="btn-dark" onclick="showAll ()"></button>
+        <button class="btn-dark" onclick="showGermany()">
+            <img src="germany.png" class="flag" alt="Германия">Германия </button>
+        <button class="btn-dark" onclick="showJapan()">
+            <img src="japan.png" class="flag" alt="Япония"> Япония </button>
+            <button class="btn" onclick="randomCar()">🎲 Случайная модель</button>
+
+        <div class="grid">
+            <div class="card" id="bmw">
+                <img src="bmw.jpg"BMW">
+                <h3>BMW M3 (1986)</h3>
+                <p3>Страна: Германия | 200 л.с</p>
+                    <button class="btn" onclick="compare('BMW M3 - 200 л.с (Германия)')"> Сравнить</button>
+                    <a href="car.html?car=bmw"
+                    class="btn">Подробнее</a>
+            </div>
+
+            <div class="card" id="toyota">
+                <img src="toyota.jpg" alt="Toyota"
+                <h3>Toyota Supra (1993)</h3>
+                <p>Страна: Япония | 330 л.с</p>
+                <button class="btn" onclick="compare('Toyota Supra - 330 л.с (Япония)')">Сравнить</button>
+              <a href="car.html?car=toyota"
+                class="btn">Подробнее</a>
+            </div>
+        
+
+        <div class="card" id="mercedes">
+            <img src="mercedes.jpg"Mercedes">
+            <h3>Mercedes 300SL (1954)</h3>
+            <p>Страна: Германия | 215 л.с</p>
+            <button class="btn" onclick="compare('Mercedes 300SL - 215 л.с (Германия)')">Сравнить</button>
+            <a href="car.html?car=mercedes"
+                    class="btn">Подробнее</a>
+        </div>
+     </div>
+
+     <div class="box">
+        <h3>Сравнение моделей:</h3>
+        <p id="compare-text">Нажмите <<Сравнить>> на любой машине.</p>
+        <button class="btn-dark" onclick="clearCompare()">Очистить список</button>
+    </div>
+</div>
+    
+<script src="script.js"></script>
+<body>
+<html>

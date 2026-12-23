@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>История - AutoHistory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <b>AutoHistory</b>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="brands.html">Бренды</a>
+            <a href="history.html">История</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="box">
+            <img src="autohistory.jpg" alt="История авто" class="history-img">
+            <h2>Как менялись автомобили</h2>
+            <p>Первые машины ездили со скоростью 15 км/ч и не имели крыши. Они управлялись рычагамимвместо руля,а дороги для них приходилось освещать керосиновыми фонарями.</p>
+            <button class="btn" onclick="toggleText()">Показать / скрыть подробности</button>
+            <p id="more-text" style="display: none; margin-top: 10 px;">
+                В 1920-х годах появились закрытые метталические кузова, а в 1980-х- системы ABS, подушки безопасности и электроника. Позже инженеры сделали ставку на аэродинамику,турбонаддув иэкономичность,а в 21 веке на дороги вышли гибриды,электромобили и первые системы авопилота.
+                </p>
+            </div>
+            <h2>Важные вехи в истории авто</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="николя.png" alt="Паровая телега Кюньо">
+            <h3>1769 — Паровой предшественник</h3>
+            <p>Николя-Жозеф Кюньо построил первую самоходную машину на паровой тяге для перевозки грузов.</p>
+        </div>
+
+        <div class="card">
+            <img src="ретро.jpg" alt="Первый бензиновый автомобиль">
+            <h3>1886 — Бензиновый двигатель</h3>
+            <p>Карл Бенц запатентовал первый в мире автомобиль с двигателем внутреннего сгорания.</p>
+        </div>
+
+        <div class="card">
+            <img src="классика ford.jpg" alt="Ford Model T">
+            <h3>1908 — Массовый выпуск</h3>
+            <p>Генри Форд запустил конвейерную сборку Model T и сделал автомобиль доступным для всех.</p>
+        </div>
+    </div>
+<div class="box">
+<h3> мини-тест по истории автомобилей</h3>
+<p> В каком году Карл Бенц получил патент на первый бензиновый автомобиль?</p>
+<button class="btn-dark" onclick="checkQuiz(false)">1769 год</button>
+<button class="btn-dark" onclick="checkQuiz(true)">1886 год</button>
+<button class="btn-dark" onclick="checkQuiz(false)">1908 год</button>
+<p id="quiz-result" style="margin-top: 10px;font-weight:bold;"></p>
+<p> Кто запустил массовый конвейерный выпуск Ford Model T?</p>
+<button class="btn-dark" onclick="checkQuiz2(false)">Карл Бенц</button>
+<button class="btn-dark" onclick="checkQuiz2(true)">Генри Форд</button>
+<button class="btn-dark" onclick="checkQuiz2(false)">Николя-Кюньо</button>
+<p id="quiz-result2" style="margin-top: 10px; font-weight: bold;"></p>
+
+</div>
+
+
+            <div class="box">
+                <h3>Предложить автомобиль в каталог</h3>
+                <input tupe="text" id="userName" placeholder="Ваше Имя">
+                <input tupe="text" id="carName" placeholder="Название машины">
+                <button class="btn" onclick="checkForm()">Отправить</button>
+                <p id="result"></p>
+            </div>
+        </div>
+         
+        <script src="script.js"></script>
+</body>
+</html>
